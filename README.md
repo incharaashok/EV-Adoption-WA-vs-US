@@ -6,8 +6,8 @@ This is a group data analysis project for *BA780 (Introduction to Data Analytics
 ---
 
 ## Overview
-This project analyzes *electric vehicle (EV) adoption trends* in *Washington State* compared to the *United States, focusing on **county-level adoption, **policy influence, and **market composition*.  
-The analysis uses data cleaning, feature engineering, and visualization to uncover insights about *BEV vs PHEV growth, **CAFV eligibility, and **utility coverage*.
+This project analyzes *electric vehicle (EV) adoption trends* in *Washington State* compared to the *United States, focusing on *county-level adoption, *policy influence, and *market composition*.  
+The analysis uses data cleaning, feature engineering, and visualization to uncover insights about *BEV vs PHEV growth, *CAFV eligibility, and *utility coverage*.
 
 ---
 
